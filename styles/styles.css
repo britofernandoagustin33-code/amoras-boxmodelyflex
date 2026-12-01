@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* reseteo */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    /* cambiar color de fondo */
+    background-color: #A9C5C5;
+}
+
+h1,
+h2,
+h3 {
+    /* agregar tipografia */
+    font-family: "poppins", sans-serif;
+}
+
+h1 {
+    /* tamaño de texto */
+    font-size: 3rem;
+}
+
+h2 {
+    /* tamaño de texto */
+    font-size: 2.5rem;
+}
+
+h3 {
+    /* tamaño de texto */
+    font-size: 2rem;
+}
+
+/* para el ancho de las imagenes */
+img {
+    max-width: 100%;
+}
+
+header {
+    /* cambiar color de fondo */
+    background-color: #D8C5A5;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+main {
+    background-color: #A9C5C5;
+    padding-bottom: 10rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.seccionImpar {
+    background-color: #B9955B;
+    color: #425359;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.seccionPar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.seccionContacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.contenedorTarjetas {
+    background-color: #D8C5A5;
+    /* sirve para llamar propiedades flex */
+    display: flex;
+
+    flex-direction: row;
+
+    justify-content: space-around;
+
+    align-items: flex-start;
+
+    /* espacios flex */
+    gap: 3rem;
+
+    padding-right: 2rem;
+    padding-left: 2rem;
+}
+
+.tarjetas {
+    width: 21rem;
+}
+
+.logo {
+    width: 15rem;
+}
+
+.boton {
+    font-size: 1.5rem;
+    border: 3px #D8C5A5 solid;
+    padding: 2rem;
+    margin: 2rem;
+}
+
+nav {
+    /* cambiar color de fondo */
+    background-color: #D8C5A5;
+}
+
+ul {
+    /* cambiar bulets de la lista */
+    list-style: none;
+
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+a {
+    /* cambiar color de texto */
+    color: #0E1A47;
+    /* decoracion de texto */
+    text-decoration: none;
+    /* cambiar tamaño de texto */
+    font-size: 2rem;
+}
+
+p {
+    /* agregar tipografia */
+    font-family: "poppins", sans-serif;
+    /* cambiar tamaño de texto */
+    font-size: 2rem;
+    /* cambiar grosor de texto */
+    font-weight: 700;
+}
+
+footer {
+    /* cambiar color de fondo */
+    background-color: #D8C5A5;
+    /* cambiar color de texto */
+    color: #425359;
+    display: flex;
+    padding: 2rem;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logosRedes {
+    width: 10rem;
+}
